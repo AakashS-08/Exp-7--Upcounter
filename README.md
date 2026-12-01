@@ -158,7 +158,8 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 
-<img width="1920" height="1080" alt="dlcd exp 7" src="https://github.com/user-attachments/assets/90735a1c-172f-440b-9a3a-fc8ad155c807" />
+<img width="1920" height="1080" alt="EXPERIMNET 7" src="https://github.com/user-attachments/assets/1a0c523b-cd30-4038-85ad-79c31d71004f" />
+
 
 
 ## Viva-Voce Questions
